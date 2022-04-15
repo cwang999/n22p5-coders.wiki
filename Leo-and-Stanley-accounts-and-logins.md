@@ -4,6 +4,8 @@
 
 
 ### logout to CRUD screen:
+![image](https://user-images.githubusercontent.com/89219476/163636353-f90081ac-0369-471a-bb99-a229cc06d36a.png)
+![image](https://user-images.githubusercontent.com/89219476/163636456-a3f75427-541f-4bfd-9a7f-7c3e094b7723.png)
 
 
 ### login required to async CRUD page:
